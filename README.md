@@ -48,6 +48,10 @@ Eyo runs on your device. Hosted models and online tools send requests to the ser
 
 AI can make mistakes. Commands and phone control can affect real files and accounts. Review sensitive actions before approving them and back up important files. See [LICENSE](LICENSE), sections 7–8, for warranty and liability terms.
 
+## Open source
+
+We’re preparing the code for public release and will open-source Eyo’s components in stages.
+
 ## Built on Codex
 
 Eyo is independently developed using the open-source [OpenAI Codex](https://github.com/openai/codex) project. It is not the official Codex app and is not affiliated with or endorsed by OpenAI.
