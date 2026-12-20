@@ -1,0 +1,9 @@
+[submodule "apps"]
+	path = apps
+	url = https://github.com/ririv/eyo-apps.git
+[submodule "codex"]
+	path = agent-core/codex
+	url = https://github.com/ririv/eyo-codex.git
+[submodule "browser-driver"]
+	path = browser-driver
+	url = https://github.com/ririv/eyo-browser-driver.git
